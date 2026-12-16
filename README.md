@@ -15,8 +15,8 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Franchise Direct Franchise API](#franchise-direct-franchise-api) | `/v2/franchisedirect/franchise` | 1 | Read one Franchise Direct profile |
-| [Franchise Direct Search API](#franchise-direct-search-api) | `/v2/franchisedirect/search` | 1 | Search Franchise Direct listings by keyword or listing URL. Each card includes a USD cash figure and a numeric minimum. |
+| [Franchise Direct Franchise API](#franchise-direct-franchise-api) | `/v2/franchisedirect/franchise` | 100 | Read one Franchise Direct profile |
+| [Franchise Direct Search API](#franchise-direct-search-api) | `/v2/franchisedirect/search` | 100 | Search Franchise Direct listings by keyword or listing URL. Each card includes a USD cash figure and a numeric minimum. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Franchise Direct profile: cash requirement, franchise fee, investment range, and training.
 
-`GET | POST https://api.piloterr.com/v2/franchisedirect/franchise` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/franchisedirect/franchise` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -176,7 +176,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Franchise Direct listings by keyword or listing URL. Each card includes a USD cash figure and a numeric minimum.
 
-`GET | POST https://api.piloterr.com/v2/franchisedirect/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/franchisedirect/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -341,7 +341,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/franchisedirect/franchise` **1**, `/v2/franchisedirect/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/franchisedirect/franchise` **100**, `/v2/franchisedirect/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Franchise Direct API return?
 
